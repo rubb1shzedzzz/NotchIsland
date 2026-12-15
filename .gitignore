@@ -1,0 +1,11 @@
+.DS_Store
+.build/
+DerivedData/
+dist/
+xcuserdata/
+*.xcuserstate
+NotchIsland.zip
+
+# OpenSpec 审阅文档（含归档）
+/openspec/changes/
+/openspec/specs/
